@@ -1,0 +1,11 @@
+intents:
+  - affection
+  - agreement
+  - gratitude
+  - praise
+  - humor
+  - sarcasm
+  - frustration
+  - request_question
+  - greeting
+  - other
